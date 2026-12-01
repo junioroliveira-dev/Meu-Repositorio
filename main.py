@@ -1,2 +1,2 @@
 print('Sistema de Controle de Estoque')
-print('Versão Inicial do Projeto')
+print('Versão 2.0 - Sistema atualizado')
